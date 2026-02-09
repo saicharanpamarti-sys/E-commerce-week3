@@ -1,0 +1,6 @@
+import styles from "./Footer.module.css";
+
+function Footer() {
+    return <div className={styles.footer}>KLU Store @ 2024</div>;
+}
+export default Footer;

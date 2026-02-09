@@ -1,0 +1,11 @@
+.skeletion{
+    text-align: center;
+    font-size: 20px;
+    padding: 50px;
+    animation: pulse is infinite 1.5s;
+}
+@keyframes pulse {
+    0% { opacity: 0.3;}
+    50% { opacity: 1;}
+    100% { opacity: 0.3;}
+}

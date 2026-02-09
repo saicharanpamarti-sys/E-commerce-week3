@@ -1,0 +1,15 @@
+.header{
+  display: flex;
+  justify-content: flex-end; /* move content to the right */
+  align-items: center;
+  height: 20vh;
+  text-shadow: 0px 0px 2px orange;
+  font-size: 20px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+               'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-weight: bold;
+}
+.logo{
+  height:15vh;
+  margin-right: 20px;
+}
